@@ -1,6 +1,9 @@
 (function() {
   /* ══════════════════════════════════════════════════════════════
-     about-combined.js v1.0.14 — About page rebuild.
+     about-combined.js v1.1.0: About page rebuild.
+     v1.1.0 (Nov 28, 2026): new hero, the /for-students and /for-mentors hero
+     with a faded photo of the three founders (group-shot.avif); Our Story
+     scrolls to the founders (#story), Donate goes to /donate.
      v1.0.14 (Apr 17, 2026): added cache-buster `?v=20260417b` to the
      Orelia Lawdins-Trent team-card image so browsers + GitHub Pages CDN
      fetch the newly uploaded headshot instead of the cached prior file.
@@ -106,14 +109,54 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
 #ab-root .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
 #ab-root .reveal.visible { opacity: 1; transform: translateY(0); }
 
-/* ─── HERO ─── */
-#ab-root .about-hero { position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; text-align: center; background: linear-gradient(135deg, #1a0510 0%, var(--ab-maroon) 35%, #2a0a14 60%, #140510 100%); padding: 130px 32px 64px; }
-#ab-root .about-hero-bg { position: absolute; inset: 0; z-index: 0; background-image: url('${ASSETS}group-shot.avif'); background-size: cover; background-position: center; opacity: 0.12; }
-#ab-root .about-hero::after { content: ''; position: absolute; bottom: -1px; left: 0; right: 0; height: 40px; background: linear-gradient(to bottom, transparent, #fff); pointer-events: none; z-index: 1; }
-#ab-root .about-hero-inner { max-width: 800px; position: relative; z-index: 2; }
-#ab-root .about-hero h1 { color: #fff; margin-bottom: 16px; letter-spacing: -0.02em; }
-#ab-root .about-hero h1 .highlight { color: var(--ab-crimson); }
-#ab-root .about-hero p.sub { color: rgba(255,255,255,0.75); font-size: 18px; line-height: 1.7; max-width: 640px; margin: 0 auto; }
+/* ─── HERO (v1.1.0, Nov 28 2026) ───
+   The /for-students and /for-mentors hero (.fm-hero in fs-combined.js), rule for rule, scoped under #ab-root so the
+   reset and the #ab-root h1/p sizes above cannot reach in. Photo: the founders (group-shot.avif), faded in from the left.
+   Two values differ from those pages, because this photo holds three people, not one: the image is 100% of the hero
+   height (not 110%, so cover scales it small enough for all three to sit right of the text, object-position 0%), and
+   the mask is opaque from 75% in from the right (not 30%), so Dr. Semien on the left does not vanish into the fade. */
+#ab-root .ab-hero { padding: 100px 0 40px; background: linear-gradient(135deg, #3a0c18 0%, #4a1020 40%, #2a0e16 100%); color: #fff; position: relative; overflow: hidden; min-height: 550px; display: flex; align-items: flex-start; }
+#ab-root .ab-hero-watermark { position: absolute; right: -5%; top: 50%; transform: translateY(-50%); width: 55%; height: 100%; object-fit: cover; object-position: 0% 50%; opacity: 0.14; mask-image: linear-gradient(to left, rgba(0,0,0,1) 75%, rgba(0,0,0,0) 100%); -webkit-mask-image: linear-gradient(to left, rgba(0,0,0,1) 75%, rgba(0,0,0,0) 100%); filter: grayscale(30%); pointer-events: none; }
+#ab-root .ab-hero::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 70% 50%, rgba(217,58,58,0.1) 0%, transparent 60%); pointer-events: none; }
+#ab-root .ab-hero-container { position: relative; z-index: 2; width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 24px; }
+#ab-root .ab-hero-content { max-width: 560px; }
+#ab-root .ab-hero h1 { font-family: 'Bricolage Grotesque', sans-serif; color: inherit; font-size: 50px; font-weight: 700; margin-bottom: 16px; line-height: 1.2; letter-spacing: -0.02em; } /* 1.2, not the 1.15 in fs-combined.js: there #fm-root h1 (1.2) wins, and 1.2 is what renders */
+#ab-root .ab-hero h1 em { font-style: normal; color: #D93A3A; }
+#ab-root .ab-hero p { font-size: 1rem; color: rgba(255,255,255,0.65); margin-bottom: 28px; line-height: 1.7; }
+#ab-root .ab-hero-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+#ab-root .ab-btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 32px; border-radius: 100px; font-weight: 600; font-size: 0.9rem; transition: all 0.25s ease; cursor: pointer; border: 2px solid transparent; font-family: 'Plus Jakarta Sans', sans-serif; line-height: 1.6; }
+#ab-root a.ab-btn-solid { background: #D93A3A; color: #fff; border-color: #D93A3A; box-shadow: 0 12px 34px rgba(217,58,58,0.35); }
+#ab-root a.ab-btn-solid:hover { background: #b82e2e; border-color: #b82e2e; transform: translateY(-2px); box-shadow: 0 16px 40px rgba(217,58,58,0.45); }
+#ab-root .ab-btn-arrow { gap: 6px !important; }
+#ab-root .ab-btn-arrow::after { content: '\\2192'; margin-left: 3px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 14px; transition: transform .25s cubic-bezier(.25,.46,.45,.94); }
+#ab-root .ab-btn-arrow:hover::after { transform: translateX(3px); }
+#ab-root a.ab-btn-outline { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.3); }
+#ab-root a.ab-btn-outline:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.6); }
+#ab-root .ab-hero-stats { display: flex; gap: 32px; margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.12); }
+#ab-root .ab-hero-stat-num { font-family: 'Bricolage Grotesque', sans-serif; font-size: 1.4rem; font-weight: 700; color: #fff; }
+#ab-root .ab-hero-stat-label { font-size: 0.72rem; color: rgba(255,255,255,0.5); margin-top: 2px; }
+#ab-root #story { scroll-margin-top: 80px; }
+@media (max-width: 1024px) {
+  #ab-root .ab-hero h1 { font-size: 2.4rem; }
+  #ab-root .ab-hero-watermark { width: 70%; opacity: 0.12; }
+}
+@media (max-width: 768px) {
+  /* The watermark stays visible on phones, as it does on /for-students and /for-mentors (their display:none loses to #fm-root img). */
+  #ab-root .ab-hero { padding: 120px 0 48px; min-height: auto; }
+  #ab-root .ab-hero-container { padding: 0 28px; }
+  #ab-root .ab-hero-content { max-width: 100%; text-align: center; }
+  #ab-root .ab-hero h1 { font-size: 1.75rem; }
+  #ab-root .ab-hero p { font-size: 1rem; margin-bottom: 28px; max-width: 100%; }
+  #ab-root .ab-hero-buttons { flex-direction: column; gap: 12px; }
+  #ab-root .ab-hero-buttons .ab-btn { width: 100%; justify-content: center; padding: 14px 32px; font-size: 14px; }
+  #ab-root .ab-hero-stats { gap: 20px; flex-wrap: wrap; margin-top: 28px; padding-top: 24px; justify-content: center; }
+  #ab-root .ab-hero-stat-num { font-size: 1.6rem; }
+}
+@media (max-width: 480px) {
+  #ab-root .ab-hero h1 { font-size: 1.75rem; }
+  #ab-root .ab-hero-stats { gap: 16px; justify-content: center; }
+  #ab-root .ab-hero-stat-num { font-size: 1.4rem; }
+}
 
 /* ─── FOUNDERS ─── */
 #ab-root .founders { background: #fff; padding: 48px 0 40px; }
@@ -231,9 +274,6 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
   #ab-root .press-small-grid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 768px) {
-  #ab-root .about-hero { padding: 110px 20px 48px; }
-  #ab-root .about-hero h1 { font-size: clamp(28px, 8vw, 40px); }
-  #ab-root .about-hero p.sub { font-size: 15px; }
   #ab-root .founders { padding: 40px 0 32px; }
   #ab-root .founders-inner { padding: 0 20px; }
   #ab-root .founders-photos { gap: 12px; }
@@ -373,17 +413,27 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
 
   root.innerHTML = `
 <!-- HERO -->
-<section class="about-hero">
-  <div class="about-hero-bg"></div>
-  <div class="about-hero-inner reveal">
-    <span class="section-tag-light">Our Story</span>
-    <h1>Three Doctors. One <span class="highlight">Mission.</span></h1>
-    <p class="sub">Founded by physicians who overcame the very barriers they now work to dismantle, P3 connects overlooked students with mentors who can open the right doors.</p>
+<section class="ab-hero">
+  <img src="${ASSETS}group-shot.avif" alt="" class="ab-hero-watermark">
+  <div class="ab-hero-container">
+    <div class="ab-hero-content">
+      <h1>Talent is universal.<br>Access is not.<br>We&rsquo;re <em>changing that.</em></h1>
+      <p>Founded in 2018 by three physicians, P3 gives every student, whatever their zip code, a mentor who can open the right door.</p>
+      <div class="ab-hero-buttons">
+        <a href="#story" class="ab-btn ab-btn-solid ab-btn-arrow" data-wa-event="about_story_click" data-wa-source="hero">Our Story</a>
+        <a href="https://www.pulseofp3.org/donate" class="ab-btn ab-btn-outline" data-wa-event="donate_click" data-wa-source="about_hero">Donate</a>
+      </div>
+      <div class="ab-hero-stats">
+        <div><div class="ab-hero-stat-num">2018</div><div class="ab-hero-stat-label">Founded</div></div>
+        <div><div class="ab-hero-stat-num">1,200+</div><div class="ab-hero-stat-label">Students and mentors</div></div>
+        <div><div class="ab-hero-stat-num">$100K</div><div class="ab-hero-stat-label">Scholarships awarded</div></div>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- FOUNDERS -->
-<section class="founders reveal">
+<section id="story" class="founders reveal">
   <div class="founders-inner">
     <div class="founders-text-block">
       <span class="section-tag">The Beginning</span>
@@ -847,6 +897,14 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
       window.scrollTo({ top: y, behavior: 'auto' });
     }
   }
+  // Hero "Our Story" button: scroll to the founders with the same 80px nav offset (Webflow's own anchor scroll ignores it).
+  var storyBtn = root.querySelector('a[href="#story"]');
+  if (storyBtn) storyBtn.addEventListener('click', function(e) {
+    var el = root.querySelector('#story');
+    if (!el) return;
+    e.preventDefault(); e.stopPropagation();
+    window.scrollTo({ top: el.getBoundingClientRect().top + window.pageYOffset - 80, behavior: 'smooth' });
+  });
   setTimeout(scrollToHash, 50);
   setTimeout(scrollToHash, 400);
   setTimeout(scrollToHash, 1200);

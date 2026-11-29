@@ -1,6 +1,10 @@
 (function() {
   /* ══════════════════════════════════════════════════════════════
-     about-combined.js v1.1.0: About page rebuild.
+     about-combined.js v1.1.1: About page rebuild.
+     v1.1.1 (Nov 28, 2026): hero CTA "Our Story" becomes "Impact Report" (the
+     2026 Annual Report PDF, new tab); closing CTA button and footer link point
+     to the 2026 report; closing headline drops last year's "Re:Frame" line;
+     hero stat labels in the Title Case of /for-students and /for-mentors.
      v1.1.0 (Nov 28, 2026): new hero, the /for-students and /for-mentors hero
      with a faded photo of the three founders (group-shot.avif); Our Story
      scrolls to the founders (#story), Donate goes to /donate.
@@ -420,13 +424,13 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
       <h1>Talent is universal.<br>Access is not.<br>We&rsquo;re <em>changing that.</em></h1>
       <p>Founded in 2018 by three physicians, P3 gives every student, whatever their zip code, a mentor who can open the right door.</p>
       <div class="ab-hero-buttons">
-        <a href="#story" class="ab-btn ab-btn-solid ab-btn-arrow" data-wa-event="about_story_click" data-wa-source="hero">Our Story</a>
+        <a href="https://drive.google.com/file/d/1Z4Ut00CNDaDnOla9-gCBinfzL8AKMzG2/view?usp=drive_link" target="_blank" rel="noopener" class="ab-btn ab-btn-solid ab-btn-arrow" data-wa-event="impact_report_click" data-wa-source="about_hero">Impact Report</a>
         <a href="https://www.pulseofp3.org/donate" class="ab-btn ab-btn-outline" data-wa-event="donate_click" data-wa-source="about_hero">Donate</a>
       </div>
       <div class="ab-hero-stats">
-        <div><div class="ab-hero-stat-num">2018</div><div class="ab-hero-stat-label">Founded</div></div>
-        <div><div class="ab-hero-stat-num">1,200+</div><div class="ab-hero-stat-label">Students and mentors</div></div>
-        <div><div class="ab-hero-stat-num">$100K</div><div class="ab-hero-stat-label">Scholarships awarded</div></div>
+        <div><div class="ab-hero-stat-num">2018</div><div class="ab-hero-stat-label">Year Founded</div></div>
+        <div><div class="ab-hero-stat-num">1,200+</div><div class="ab-hero-stat-label">Registered Users</div></div>
+        <div><div class="ab-hero-stat-num">$100K</div><div class="ab-hero-stat-label">Scholarships Awarded</div></div>
       </div>
     </div>
   </div>
@@ -710,11 +714,11 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
 
 <!-- FINAL CTA -->
 <section class="final-cta reveal">
-  <h2>Ready to <span class="highlight">Re:Frame</span> what's possible?</h2>
+  <h2>Ready to open <span class="highlight">the right door?</span></h2>
   <p>Whether you're a student seeking mentorship, a professional ready to give back, or an institution looking to drive outcomes — there's a place for you at P3.</p>
   <div class="cta-buttons">
     <a href="https://www.pulseofp3.org/download" class="cta-btn-primary">Get the App →</a>
-    <a href="https://drive.google.com/file/d/1IrFocCsboO6mLZsG3GAlHjmKv_V7a9Sn/view?usp=drive_link" target="_blank" rel="noopener" class="cta-btn-outline">Annual Report 2025</a>
+    <a href="https://drive.google.com/file/d/1Z4Ut00CNDaDnOla9-gCBinfzL8AKMzG2/view?usp=drive_link" target="_blank" rel="noopener" class="cta-btn-outline">Annual Report 2026</a>
   </div>
 </section>
 
@@ -761,7 +765,7 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
       <h4>About</h4>
       <a href="/about/about">Our Story</a>
       <a href="/about/about#team">Team</a>
-      <a href="https://drive.google.com/file/d/1IrFocCsboO6mLZsG3GAlHjmKv_V7a9Sn/view?usp=drive_link" target="_blank" rel="noopener">Annual Report</a>
+      <a href="https://drive.google.com/file/d/1Z4Ut00CNDaDnOla9-gCBinfzL8AKMzG2/view?usp=drive_link" target="_blank" rel="noopener">Annual Report</a>
       <a href="/about/about#press">Press</a>
     </div>
     <div class="p3-footer-col">

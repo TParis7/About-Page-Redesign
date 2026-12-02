@@ -442,7 +442,7 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
     <div class="founders-text-block">
       <span class="section-tag">The Beginning</span>
       <h2>Born from <span class="highlight">lived experience</span></h2>
-      <p>In 2018, three board-certified physicians — Dr. Maxime Madhere, Dr. Joseph Semien, and Dr. Pierre Johnson — launched the Pulse of Perseverance Project. What began as a memoir about perseverance became a movement — a free mobile platform that gives every ambitious student access to the mentors, guidance, and opportunities they deserve.</p>
+      <p>In 2018, three board-certified Black physicians — Dr. Maxime Madhere, Dr. Joseph Semien, and Dr. Pierre Johnson — launched the Pulse of Perseverance Project. What began as a memoir about perseverance became a movement — a free mobile platform that gives every ambitious student access to the mentors, guidance, and opportunities they deserve.</p>
       <p>Their shared journey from underserved communities to the top of medicine revealed a systemic truth: talent is universal, but access is not.</p>
     </div>
     <div class="founders-photos">

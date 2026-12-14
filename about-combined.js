@@ -2,7 +2,7 @@
   /* ══════════════════════════════════════════════════════════════
      about-combined.js v1.1.2: About page rebuild.
      v1.1.2 (Dec 14, 2026): Board and Leadership merged into one Leadership
-     Team section (Max, Joe, Pierre, Thomas, then the board); Alex and the
+     Team section (Max, Thomas, Joe, Pierre, then the board); Alex and the
      3Advance platform card removed.
      v1.1.1 (Nov 28, 2026): hero CTA "Our Story" becomes "Impact Report" (the
      2026 Annual Report PDF, new tab); closing CTA button and footer link point
@@ -551,25 +551,25 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
         <div class="team-card-info">
           <div class="team-card-name">Dr. Maxime Madhere</div>
           <div class="team-card-role">CEO &amp; Co-Founder</div>
-          <div class="team-card-bio">Leader dedicated to expanding access to mentorship &amp; opportunity via tech/partnerships. Board member of 100 Black Men of Metro Baton Rouge.</div>
+          <div class="team-card-bio">Expands student access to mentorship and opportunity. Board member, 100 Black Men of Metro Baton Rouge.</div>
         </div>
       </div>
-      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}joe_board.avif" alt="Dr. Joseph Semien"></div><div class="team-card-info"><div class="team-card-name">Dr. Joseph Semien</div><div class="team-card-role">Co-Founder</div><div class="team-card-bio">Board Certified OB/GYN. Youth advocate, fatherhood speaker, and health equity leader in Louisiana.</div></div></div>
-      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}pierre_board.avif" alt="Dr. Pierre Johnson"></div><div class="team-card-info"><div class="team-card-name">Dr. Pierre Johnson</div><div class="team-card-role">Co-Founder</div><div class="team-card-bio">Board Certified OB/GYN. Community health volunteer, mentor pipeline builder, and Chicago civic leader.</div></div></div>
       <div class="team-card">
         <div class="team-card-photo"><img src="${ASSETS}thomas_exec.png" alt="Thomas Paris"></div>
         <div class="team-card-info">
           <div class="team-card-name">Thomas Paris</div>
           <div class="team-card-role">Chief Operating Officer</div>
-          <div class="team-card-bio">15 years scaling EdTech platforms across the US, Asia, and EU. Leads operations, partnerships, and grant strategy at P3.</div>
+          <div class="team-card-bio">15 years scaling EdTech across the US, Asia, and EU. Leads operations, partnerships, and grants.</div>
         </div>
       </div>
-      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}george_board.png" alt="George Christo-Baker"></div><div class="team-card-info"><div class="team-card-name">George Christo-Baker</div><div class="team-card-role">Board Member</div><div class="team-card-bio">Financial Advisor at Wells Fargo. Chicago youth development advocate dedicated to expanding P3's commercial impact.</div></div></div>
+      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}joe_board.avif" alt="Dr. Joseph Semien"></div><div class="team-card-info"><div class="team-card-name">Dr. Joseph Semien</div><div class="team-card-role">Co-Founder</div><div class="team-card-bio">Board Certified OB/GYN. Youth advocate, fatherhood speaker, and health equity leader in Louisiana.</div></div></div>
+      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}pierre_board.avif" alt="Dr. Pierre Johnson"></div><div class="team-card-info"><div class="team-card-name">Dr. Pierre Johnson</div><div class="team-card-role">Co-Founder</div><div class="team-card-bio">Board Certified OB/GYN. Community health volunteer, mentor pipeline builder, and Chicago civic leader.</div></div></div>
+      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}george_board.png" alt="George Christo-Baker"></div><div class="team-card-info"><div class="team-card-name">George Christo-Baker</div><div class="team-card-role">Board Member</div><div class="team-card-bio">Financial Advisor, Wells Fargo. Chicago youth advocate growing P3's commercial impact.</div></div></div>
       <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}vondale_board.avif" alt="Vondale Singleton"></div><div class="team-card-info"><div class="team-card-name">Vondale Singleton</div><div class="team-card-role">Board Member</div><div class="team-card-bio">Founder of CHAMPS Male Mentoring. CEO, Brilliance &amp; Excellence NFP. MBK Chicago backbone leader.</div></div></div>
       <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}kristen-v-carter-headshot.jpg" alt="Kristen Carter"></div><div class="team-card-info"><div class="team-card-name">Kristen Carter</div><div class="team-card-role">Board Member</div><div class="team-card-bio">Award-winning TV executive producer. Founder of Trust Your Magic. Hofstra University.</div></div></div>
-      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}orelia.jpg?v=20260417b" alt="Orelia Lawdins-Trent"></div><div class="team-card-info"><div class="team-card-name">Orelia Lawdins-Trent</div><div class="team-card-role">Legal Liaison</div><div class="team-card-bio">Litigation Attorney, Lawdins Law &amp; Associates. Ensures P3 operates with legal integrity and compliance.</div></div></div>
-      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}andrea-madhere-headshot.jpg" alt="Dr. Andrea Madhere"></div><div class="team-card-info"><div class="team-card-name">Dr. Andrea Madhere</div><div class="team-card-role">Secretary</div><div class="team-card-bio">Owner, Chiropractic Concierge. Foundation Chair, Jack and Jill of America, Baton Rouge chapter.</div></div></div>
-      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}stan_board.avif" alt="Stanley Savage"></div><div class="team-card-info"><div class="team-card-name">Stanley Savage</div><div class="team-card-role">Treasurer</div><div class="team-card-bio">Manager of Financial Audit at Blue Cross Blue Shield. VP Finance, 100 Black Men of Metro Baton Rouge.</div></div></div>
+      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}orelia.jpg?v=20260417b" alt="Orelia Lawdins-Trent" style="transform: scale(1.7); transform-origin: 50% 42%;"></div><div class="team-card-info"><div class="team-card-name">Orelia Lawdins-Trent</div><div class="team-card-role">Legal Liaison</div><div class="team-card-bio">Litigation Attorney, Lawdins Law &amp; Associates. Keeps P3 operating with legal integrity.</div></div></div>
+      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}andrea-madhere-headshot.jpg" alt="Dr. Andrea Madhere" style="transform: scale(1.7); transform-origin: 74% 22%;"></div><div class="team-card-info"><div class="team-card-name">Dr. Andrea Madhere</div><div class="team-card-role">Secretary</div><div class="team-card-bio">Owner, Chiropractic Concierge. Foundation Chair, Jack and Jill of America, Baton Rouge chapter.</div></div></div>
+      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}stan_board.avif" alt="Stanley Savage"></div><div class="team-card-info"><div class="team-card-name">Stanley Savage</div><div class="team-card-role">Treasurer</div><div class="team-card-bio">Financial Audit Manager, Blue Cross Blue Shield. VP Finance, 100 Black Men of Metro Baton Rouge.</div></div></div>
     </div>
   </div>
 </section>

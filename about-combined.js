@@ -201,7 +201,7 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
 #ab-root .team-card:hover { transform: translateY(-6px); box-shadow: 0 16px 48px rgba(0,0,0,0.1); }
 #ab-root .leadership .team-card { background: #fff; }
 #ab-root .board-section .team-card { background: var(--ab-warm-gray); }
-#ab-root .team-card-photo { width: 100%; aspect-ratio: 1/1; overflow: hidden; background: var(--ab-warm-gray-2); }
+#ab-root .team-card-photo { width: 100%; aspect-ratio: 1/1; overflow: hidden; background: var(--ab-warm-gray-2); border-radius: var(--ab-radius-lg) var(--ab-radius-lg) 0 0; isolation: isolate; -webkit-mask-image: -webkit-radial-gradient(white, black); }
 #ab-root .team-card-photo img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
 #ab-root .team-card.team-card-text-only { display: flex; flex-direction: column; justify-content: flex-start; padding: 24px 22px; }
 #ab-root .team-card.team-card-text-only .team-card-photo { display: none; }

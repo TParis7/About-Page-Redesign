@@ -1,6 +1,9 @@
 (function() {
   /* ══════════════════════════════════════════════════════════════
-     about-combined.js v1.1.1: About page rebuild.
+     about-combined.js v1.1.2: About page rebuild.
+     v1.1.2 (Dec 14, 2026): Board and Leadership merged into one Leadership
+     Team section (Max, Joe, Pierre, Thomas, then the board); Alex and the
+     3Advance platform card removed.
      v1.1.1 (Nov 28, 2026): hero CTA "Our Story" becomes "Impact Report" (the
      2026 Annual Report PDF, new tab); closing CTA button and footer link point
      to the 2026 report; closing headline drops last year's "Re:Frame" line;
@@ -192,6 +195,7 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
 #ab-root .board-section { background: #fff; padding: 48px 0 40px; }
 #ab-root .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
 #ab-root .team-grid.three-col { grid-template-columns: repeat(3, 1fr); }
+#ab-root .team-grid.five-col { grid-template-columns: repeat(5, 1fr); gap: 20px; }
 #ab-root .team-card { background: #fff; border-radius: var(--ab-radius-lg); overflow: hidden; box-shadow: var(--ab-shadow-card); transition: transform var(--ab-transition), box-shadow var(--ab-transition); }
 #ab-root .team-card:hover { transform: translateY(-6px); box-shadow: 0 16px 48px rgba(0,0,0,0.1); }
 #ab-root .leadership .team-card { background: #fff; }
@@ -273,6 +277,7 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
   #ab-root .founders-photos { max-width: 700px; }
   #ab-root .team-grid { grid-template-columns: repeat(3, 1fr); }
   #ab-root .team-grid.three-col { grid-template-columns: repeat(3, 1fr); }
+  #ab-root .team-grid.five-col { grid-template-columns: repeat(2, 1fr); max-width: 720px; margin-left: auto; margin-right: auto; }
   #ab-root .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 40px 32px; }
   #ab-root .press-big-grid { grid-template-columns: repeat(2, 1fr); }
   #ab-root .press-small-grid { grid-template-columns: repeat(3, 1fr); }
@@ -287,6 +292,7 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
   #ab-root .leadership, #ab-root .board-section { padding: 40px 0 32px; }
   #ab-root .team-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
   #ab-root .team-grid.three-col { grid-template-columns: repeat(2, 1fr); }
+  #ab-root .team-grid.five-col { grid-template-columns: repeat(2, 1fr); }
   #ab-root .team-card-info { padding: 16px 14px 18px; }
   #ab-root .team-card-name { font-size: 16px; }
   #ab-root .team-card-bio { font-size: 12.5px; }
@@ -304,6 +310,7 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
 @media (max-width: 420px) {
   #ab-root .team-grid { grid-template-columns: 1fr; max-width: 320px; margin-left: auto; margin-right: auto; }
   #ab-root .team-grid.three-col { grid-template-columns: 1fr; }
+  #ab-root .team-grid.five-col { grid-template-columns: 1fr; }
   #ab-root .press-small-grid { grid-template-columns: 1fr; }
   #ab-root .stats-grid { grid-template-columns: 1fr 1fr; }
   #ab-root .founders-photos { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
@@ -530,15 +537,15 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
   </div>
 </section>
 
-<!-- LEADERSHIP -->
+<!-- LEADERSHIP (Board and Team merged Dec 14, 2026) -->
 <section id="team" class="leadership reveal">
   <div class="section-inner">
     <div class="section-header">
       <span class="section-tag">Leadership Team</span>
       <h2>The people <span style="color: var(--ab-crimson);">behind P3</span></h2>
-      <p>Operators, builders, and mission-driven leaders working to close the access gap.</p>
+      <p style="text-wrap: balance;">Advisors, advocates, operators, and co-founders who keep Pulse growing every day.</p>
     </div>
-    <div class="team-grid">
+    <div class="team-grid five-col">
       <div class="team-card">
         <div class="team-card-photo"><img src="${ASSETS}max_exec.png" alt="Dr. Maxime Madhere"></div>
         <div class="team-card-info">
@@ -547,6 +554,8 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
           <div class="team-card-bio">Leader dedicated to expanding access to mentorship &amp; opportunity via tech/partnerships. Board member of 100 Black Men of Metro Baton Rouge.</div>
         </div>
       </div>
+      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}joe_board.avif" alt="Dr. Joseph Semien"></div><div class="team-card-info"><div class="team-card-name">Dr. Joseph Semien</div><div class="team-card-role">Co-Founder</div><div class="team-card-bio">Board Certified OB/GYN. Youth advocate, fatherhood speaker, and health equity leader in Louisiana.</div></div></div>
+      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}pierre_board.avif" alt="Dr. Pierre Johnson"></div><div class="team-card-info"><div class="team-card-name">Dr. Pierre Johnson</div><div class="team-card-role">Co-Founder</div><div class="team-card-bio">Board Certified OB/GYN. Community health volunteer, mentor pipeline builder, and Chicago civic leader.</div></div></div>
       <div class="team-card">
         <div class="team-card-photo"><img src="${ASSETS}thomas_exec.png" alt="Thomas Paris"></div>
         <div class="team-card-info">
@@ -555,44 +564,6 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
           <div class="team-card-bio">15 years scaling EdTech platforms across the US, Asia, and EU. Leads operations, partnerships, and grant strategy at P3.</div>
         </div>
       </div>
-      <div class="team-card">
-        <div class="team-card-photo"><img src="${ASSETS}alex.png" alt="Alex Strand"></div>
-        <div class="team-card-info">
-          <div class="team-card-name">Alex Strand</div>
-          <div class="team-card-role">Chief Revenue Officer</div>
-          <div class="team-card-bio">BD leader with experience scaling startups from pre-seed to Series B. Leads all four revenue pillars driving P3's sustainability.</div>
-        </div>
-      </div>
-      <div class="team-card team-card-text-only">
-        <div class="team-card-info">
-          <div class="team-card-name">Platform Team</div>
-          <span class="tcf-badge">3Advance</span>
-          <div class="team-card-bio">Full-stack product team that owns day-to-day engineering and delivery for the P3 mobile platform.</div>
-          <ul class="tcf-list">
-            <li>Darren Gibney, <em>Chief Technology Officer</em></li>
-            <li>Mark Evans, <em>Senior Director of Delivery</em></li>
-            <li>Heather Hayes, <em>Product Manager</em></li>
-            <li>Kieran Holden, <em>Design Lead</em></li>
-            <li>Paul Swail, <em>Director of Engineering</em></li>
-            <li>Sandip Chaulagain, <em>Mobile Lead</em></li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- BOARD -->
-<section class="board-section reveal">
-  <div class="section-inner">
-    <div class="section-header">
-      <span class="section-tag">Board of Directors</span>
-      <h2>Guided by <span style="color: var(--ab-crimson);">purpose</span></h2>
-      <p>Advisors, advocates, and co-founders who keep P3 mission-aligned and growth-ready.</p>
-    </div>
-    <div class="team-grid">
-      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}joe_board.avif" alt="Dr. Joseph Semien"></div><div class="team-card-info"><div class="team-card-name">Dr. Joseph Semien</div><div class="team-card-role">Co-Founder</div><div class="team-card-bio">Board Certified OB/GYN. Youth advocate, fatherhood speaker, and health equity leader in Louisiana.</div></div></div>
-      <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}pierre_board.avif" alt="Dr. Pierre Johnson"></div><div class="team-card-info"><div class="team-card-name">Dr. Pierre Johnson</div><div class="team-card-role">Co-Founder</div><div class="team-card-bio">Board Certified OB/GYN. Community health volunteer, mentor pipeline builder, and Chicago civic leader.</div></div></div>
       <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}george_board.png" alt="George Christo-Baker"></div><div class="team-card-info"><div class="team-card-name">George Christo-Baker</div><div class="team-card-role">Board Member</div><div class="team-card-bio">Financial Advisor at Wells Fargo. Chicago youth development advocate dedicated to expanding P3's commercial impact.</div></div></div>
       <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}vondale_board.avif" alt="Vondale Singleton"></div><div class="team-card-info"><div class="team-card-name">Vondale Singleton</div><div class="team-card-role">Board Member</div><div class="team-card-bio">Founder of CHAMPS Male Mentoring. CEO, Brilliance &amp; Excellence NFP. MBK Chicago backbone leader.</div></div></div>
       <div class="team-card"><div class="team-card-photo"><img src="${ASSETS}kristen-v-carter-headshot.jpg" alt="Kristen Carter"></div><div class="team-card-info"><div class="team-card-name">Kristen Carter</div><div class="team-card-role">Board Member</div><div class="team-card-bio">Award-winning TV executive producer. Founder of Trust Your Magic. Hofstra University.</div></div></div>

@@ -196,6 +196,7 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
 #ab-root .team-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
 #ab-root .team-grid.three-col { grid-template-columns: repeat(3, 1fr); }
 #ab-root .team-grid.five-col { grid-template-columns: repeat(5, 1fr); gap: 20px; }
+#ab-root .team-grid.five-col .team-card-name { font-size: clamp(14px, 1.2vw, 15.5px); white-space: nowrap; }
 #ab-root .team-card { background: #fff; border-radius: var(--ab-radius-lg); overflow: hidden; box-shadow: var(--ab-shadow-card); transition: transform var(--ab-transition), box-shadow var(--ab-transition); }
 #ab-root .team-card:hover { transform: translateY(-6px); box-shadow: 0 16px 48px rgba(0,0,0,0.1); }
 #ab-root .leadership .team-card { background: #fff; }

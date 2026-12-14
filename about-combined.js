@@ -558,7 +558,7 @@ body.ab-active { background: #fff; margin: 0; padding: 0; opacity: 1 !important;
         <div class="team-card-photo"><img src="${ASSETS}thomas_exec.png" alt="Thomas Paris"></div>
         <div class="team-card-info">
           <div class="team-card-name">Thomas Paris</div>
-          <div class="team-card-role">Chief Operating Officer</div>
+          <div class="team-card-role">COO</div>
           <div class="team-card-bio">15 years scaling EdTech across the US, Asia, and EU. Leads operations, partnerships, and grants.</div>
         </div>
       </div>
